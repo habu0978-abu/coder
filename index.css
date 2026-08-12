@@ -446,9 +446,9 @@ textarea {
 
 .image-box {
     height: 520px;
-    background:
-        linear-gradient(145deg, #151821, #090b10);
+    background:linear-gradient(145deg, #151821, #090b10);
     padding: 15px;
+    overflow: hidden;
 }
 
 .profile-placeholder {
@@ -460,6 +460,13 @@ textarea {
     justify-content: center;
     align-items: center;
     color: white;
+}
+
+.profile-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
 .profile-placeholder i {
