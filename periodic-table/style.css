@@ -1,0 +1,184 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: black;
+  font-family: Arial, sans-serif;
+}
+
+#menu {
+  position: fixed;
+  top: 14px;
+  left: 50%;
+  z-index: 10;
+
+  display: flex;
+  gap: 10px;
+
+  transform: translateX(-50%);
+}
+
+#menu button {
+  padding: 6px 11px;
+  border: 0;
+
+  background: transparent;
+  color: #999;
+
+  font-family: monospace;
+  font-size: 13px;
+
+  cursor: pointer;
+}
+
+#menu button.active {
+  background: #eeeeee;
+  color: #555555;
+}
+
+#scene {
+  position: absolute;
+  inset: 0;
+
+  perspective: 1600px;
+  cursor: grab;
+  touch-action: none;
+}
+
+#scene:active {
+  cursor: grabbing;
+}
+
+#world {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  width: 0;
+  height: 0;
+
+  transform-style: preserve-3d;
+}
+
+.element {
+  position: absolute;
+
+  width: 80px;
+  height: 105px;
+
+  margin-top: -52.5px;
+  margin-left: -40px;
+
+  border: 1px solid rgba(0, 255, 110, 0.72);
+  background: rgba(0, 70, 32, 0.67);
+  color: #57ff80;
+
+  box-shadow:
+    0 0 8px rgba(0, 255, 90, 0.55),
+    inset 0 0 10px rgba(0, 255, 100, 0.2);
+
+  text-align: center;
+  transform-style: preserve-3d;
+
+  transition:
+    transform 1.7s ease-in-out,
+    background 0.2s,
+    box-shadow 0.2s;
+}
+
+.element:hover {
+  background: rgba(0, 255, 80, 0.3);
+  box-shadow: 0 0 28px #00ff66;
+}
+
+.number {
+  position: absolute;
+  top: 5px;
+  right: 6px;
+
+  font-size: 8px;
+}
+
+.symbol {
+  position: absolute;
+  top: 25px;
+  right: 0;
+  left: 0;
+
+  font-size: 28px;
+  font-weight: bold;
+
+  text-shadow: 0 0 15px currentColor;
+}
+
+.details {
+  position: absolute;
+  right: 0;
+  bottom: 7px;
+  left: 0;
+
+  font-size: 7px;
+}
+
+/* Different element colours */
+
+.g1 {
+  color: #d5ff00;
+  border-color: #aaff00;
+  background: rgba(75, 95, 0, 0.64);
+}
+
+.g2 {
+  color: #ff274f;
+  border-color: #ff1643;
+  background: rgba(95, 0, 22, 0.7);
+}
+
+.g3 {
+  color: #ff9d22;
+  border-color: #ff7b00;
+  background: rgba(90, 38, 0, 0.7);
+}
+
+.g4 {
+  color: #00ffd9;
+  border-color: #00dba9;
+  background: rgba(0, 72, 62, 0.68);
+}
+
+/* Phone screen */
+
+@media (max-width: 600px) {
+  #menu {
+    top: 8px;
+    gap: 3px;
+  }
+
+  #menu button {
+    padding: 5px 7px;
+    font-size: 11px;
+  }
+
+  .element {
+    width: 90px;
+    height: 120px;
+
+    margin-top: -60px;
+    margin-left: -45px;
+  }
+
+  .symbol {
+    top: 30px;
+    font-size: 32px;
+  }
+
+  .details {
+    font-size: 9px;
+  }
+}

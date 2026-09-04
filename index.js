@@ -323,7 +323,7 @@ contactForm.addEventListener(
     "submit",
     event => {
 
-        event.preventDefault();
+        // event.preventDefault();
 
         const button =
             contactForm.querySelector(

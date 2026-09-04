@@ -700,7 +700,8 @@
                         <span>JavaScript</span>
                     </div>
 
-                    <a href="#" class="project-arrow">
+                    <a href="periodic-table/index.html" class="project-arrow"
+                    target="_blank">
                         <i class="fa-solid fa-arrow-up-right-from-square"></i>
                     </a>
 
@@ -1035,12 +1036,15 @@
                     </a>
 
                 </div>
-
+`
             </div>
 
 
 
-            <form class="contact-form reveal" id="contactForm">
+            <form class="contact-form reveal"
+                  id="contactForm"
+                  action="https://formspree.io/f/mzepgqkg"
+                  method="POST">
 
                 <div class="input-group">
 
@@ -1050,6 +1054,7 @@
 
                     <input
                         type="text"
+                        name="name"
                         placeholder="Enter your name"
                         required
                     >
@@ -1065,6 +1070,7 @@
 
                     <input
                         type="email"
+                        name="email"
                         placeholder="Enter your email"
                         required
                     >
@@ -1080,6 +1086,7 @@
 
                     <input
                         type="text"
+                        name="subject"
                         placeholder="What's this about?"
                     >
 
@@ -1093,6 +1100,7 @@
                     </label>
 
                     <textarea
+                        name="message"
                         placeholder="Write your message..."
                         rows="6"
                         required
